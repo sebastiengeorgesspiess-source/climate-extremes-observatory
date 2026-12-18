@@ -1,5 +1,21 @@
 # Climate Extremes & Earth System Observatory 2.2.0
 
+## What does zero on the sea-level chart mean?
+
+The parser subtracts the mean of the 1993 samples from each measured value. A value of zero marks that reference level. A missing measurement cannot be interpreted as zero.
+
+[Open the related dashboard or methods page](https://sebastienspiess.ch/climate/)
+
+### Local check · 18 December 2026
+
+From the repository root, use Flask and requests to check the reference year, missing sentinels, units, duplicate times and non-finite values using synthetic data.
+
+~~~sh
+python test_sea_level.py
+~~~
+
+Earlier release manifests and citations refer to their dated snapshots. The local check covers the source in this branch.
+
 ## 11 September 2026 · 2.2.0
 
 See [the dated release notes](RELEASE-20260911.md) for the reviewed changes and verification. Zenodo archival updates are pending; existing DOI links identify their older archived versions, not this source update.
