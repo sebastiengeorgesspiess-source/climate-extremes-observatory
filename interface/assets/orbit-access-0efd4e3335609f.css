@@ -1,0 +1,25 @@
+.ss-global-nav .ss-global-navlinks>a,.ss-global-nav .ss-global-menu,.ss-project-story .ss-project-more summary{font-size:clamp(.8125rem,.8vw,.94rem)!important}
+.ss-global-nav .ss-global-navlinks>a:not(.ss-global-contact):not([aria-current]){color:#d3e4f4!important}
+.ss-global-nav .ss-global-navlinks>a.orb-switch{color:#71f5e1!important;border:1px solid #538985;border-radius:22px;padding:6px 12px;white-space:nowrap}
+.ss-global-nav :focus-visible,.orb-chart button:focus-visible,.ss-project-story summary:focus-visible{outline:3px solid #81ffe7!important;outline-offset:3px}
+.ss-project-story .ss-project-copy>p,.ss-project-story .ss-project-details p{font-size:clamp(.94rem,1vw,1.05rem)!important;line-height:1.55!important;color:#d1dfed}
+.ss-project-story .orb-data,.orb-data{display:block;font:500 13px/1.45 system-ui;color:#91eadf;letter-spacing:.01em;text-transform:none;margin:5px 0 0;overflow-wrap:anywhere}
+.orb-data[data-warn]{color:#ffcf88}
+.orb-notice{display:block;background:#102237;color:#fff;text-align:center;font:14px/1.5 system-ui;padding:6px}
+.orb-notice a{color:#8affef;text-decoration:underline}
+.orb-chart{padding:clamp(16px,3vw,38px);margin:20px auto 32px;border:1px solid #35606b;border-radius:20px;background:linear-gradient(105deg,#0b2132,#080f23);color:#f3faff;max-width:100%;box-sizing:border-box}
+.orb-chart h3{font:600 clamp(20px,2vw,29px)/1.32 system-ui;margin:0 0 12px;color:inherit}
+.orb-chart p{font:16px/1.5 system-ui;color:#d1e0eb;margin:10px 0}
+.orb-chart button{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) 4ch;align-items:center;text-align:left;text-transform:none;letter-spacing:normal;width:100%;gap:12px;color:#e2edf9;border:0;border-radius:8px;padding:10px;background:none;font:500 15px/1.45 system-ui;cursor:pointer;white-space:normal}
+.orb-chart button i{display:block;height:9px;border-radius:8px;background:#809bc2;justify-self:end}
+.orb-chart button[aria-pressed=true],.orb-chart button:hover{background:#153249;color:#7cfaea}
+.orb-chart button[aria-pressed=true] i{background:#65f9e4}
+@media(prefers-reduced-motion:no-preference){.orb-chart button i{transition:background .24s;animation:orb-entry .5s ease-out;transform-origin:right}.ss-global-navlinks a{transition:color .16s,background-color .16s}@keyframes orb-entry{from{transform:scaleX(.05)}}}
+@media(max-width:640px){.orb-chart button{grid-template-columns:1fr 4ch}.orb-chart button i{grid-row:2;grid-column:1/-1}.ss-global-nav .ss-global-navlinks>a{min-height:40px}}
+@media print{.orb-notice{display:none}}
+html body .ss-project-story.orb-compact{grid-template-columns:minmax(0,1fr)!important;min-height:0!important;align-items:start}
+html body .ss-project-story.orb-compact>.ss-project-copy{grid-column:1/-1;min-width:0;padding:12px clamp(14px,1.55vw,24px)}
+html body .ss-project-story.orb-compact>.ss-project-more{grid-column:1/-1;border-left:0;height:auto;min-height:0;border-top:1px solid #273e54}
+html body .ss-project-story.orb-compact>.ss-project-more>summary{justify-content:flex-start;min-height:42px;height:auto;padding:9px clamp(14px,1.55vw,24px)}
+html body .ss-project-story.orb-compact .orb-data{line-height:1.4;margin-top:6px}
+@media(max-width:760px){html body .ss-project-story.orb-compact>.ss-project-copy{padding:9px 12px}html body .ss-project-story.orb-compact h2{overflow-wrap:anywhere}}

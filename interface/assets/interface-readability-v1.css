@@ -1,0 +1,44 @@
+/* Targeted corrections at 100% zoom. Linked only on non-Notes, non-home pages.
+   Keep headings, metrics, map geometry and each application's layout intact. */
+.ss-project-story { width:calc(100% - 2 * clamp(16px,2vw,40px)); }
+.ss-project-story p { font-size:15px; line-height:1.55; }
+.ss-project-story .ss-project-copy { min-width:0; }
+.ss-project-meta dt,.ss-project-meta dd { font-size:12px; }
+.ss-project-story .ss-project-details { max-height:70dvh; overflow:auto; }
+
+/* Undo old shared rules that reduced explanatory copy to 11–13px. */
+body main :is(.hero p,.lead,.sub,.module p,.domain p,.method-list p,
+ .dimension p,.gap-row p,.future p,.ocean-card p,.map-head p,.section-head p,
+ .compound-head p,.mechanism p,.definition p,.publication p,.notice p,.matrix p,
+ .signal p,.guardrail,.heat-note,.method-note,.source-note) {
+ font-size:16px !important; line-height:1.6 !important;
+}
+body main :is(p.boundary,p.note,p.callout) {
+ font-size:15px !important; line-height:1.6 !important;
+}
+body main :is(.control label,.controls label,.heat-controls label,
+ .compound-controls label,.metric span,.mini span,.fact span,.system-kpi span,
+ .system-kpi small,.profile-kpi span,.observed-kpi span,.kpi small,
+ .module .num,.module .state,.chart-legend,.legend,.chart-meta span) {
+ font-size:13px !important; line-height:1.5 !important;
+}
+body main :is(button,select,input:not([type=range]),.btn) {
+ font-size:14px !important;
+}
+body main :is(.tabs,.toggle) { flex-wrap:wrap; }
+
+/* Restore explanatory text without enlarging all data-value spans. */
+body[data-observatory=health] main :is(p span,p b,p i),
+body[data-observatory=machine] main :is(p span,p b,p i) {
+ font-size:inherit !important;
+}
+body[data-observatory=futures] main .hero p { font-size:16px !important; }
+body[data-observatory=futures] #chart .axis-label {
+ font-size:13px !important; fill:#b8cad7;
+}
+@media(max-width:700px) {
+ body main :is(select,input:not([type=range]):not([type=checkbox]):not([type=radio])) {
+  font-size:16px !important;
+ }
+ .ss-project-story { width:calc(100% - 32px); }
+}

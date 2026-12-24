@@ -1,0 +1,59 @@
+:root{--ss-void:#05070a;--ss-emerald:#72ddff;--ss-mint:#a8ecff;--ss-line:rgba(114,221,255,.24);--ss-glass:rgba(8,13,20,.88)}
+
+body[data-observatory="futures"],body[data-observatory="health"],body[data-observatory="climate"]{--ss-emerald:#70f0ce;--ss-mint:#b9f9e6;--ss-line:rgba(112,240,206,.24)}
+
+body{background-color:var(--ss-void)}
+
+.ss-ribbon{position:relative;z-index:1200;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px clamp(15px,3vw,38px);background:linear-gradient(90deg,rgba(5,7,10,.98),rgba(11,22,34,.96),rgba(5,7,10,.98));border-bottom:1px solid var(--ss-line);box-shadow:0 10px 35px rgba(0,0,0,.38);font:600 12px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;color:#d6f7ff}
+
+.ss-ribbon:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ss-emerald);box-shadow:0 0 15px var(--ss-emerald);animation:ss-pulse 2.6s ease-in-out infinite}
+
+.ss-id{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.ss-id b{color:#fff;letter-spacing:.17em;font-size:13px}
+.ss-id span{color:#88a8b8;font-size:11px;letter-spacing:.08em}
+
+.ss-links{display:flex;align-items:center;justify-content:flex-end;gap:5px;flex-wrap:wrap}
+.ss-links a{color:#91acba!important;text-decoration:none!important;padding:8px 10px;border:1px solid transparent;border-radius:6px;transition:.22s ease;font-size:11px}
+.ss-links a:hover,.ss-links a[aria-current="page"]{color:#effbff!important;background:color-mix(in srgb,var(--ss-emerald) 8%,transparent);border-color:var(--ss-line);text-shadow:0 0 10px color-mix(in srgb,var(--ss-emerald) 50%,transparent)}
+
+.ss-pagecode{color:#7895a4;margin-left:auto;white-space:nowrap}
+
+@keyframes ss-pulse{50%{opacity:.35;transform:scale(.7);box-shadow:0 0 4px var(--ss-emerald)}
+}
+
+@media(max-width:760px){.ss-ribbon{align-items:flex-start;flex-wrap:wrap}
+.ss-links{order:3;width:100%;justify-content:flex-start}
+.ss-pagecode{display:none}
+.ss-id span{display:none}
+}
+
+@media(prefers-reduced-motion:reduce){.ss-ribbon:before{animation:none}
+}
+
+.ss-trustbar{position:relative;z-index:1100;min-height:36px;display:flex;align-items:center;gap:14px;padding:7px clamp(15px,3vw,38px);overflow-x:auto;white-space:nowrap;background:rgba(5,10,16,.94);border-bottom:1px solid var(--ss-line);font:600 10px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.07em;text-transform:uppercase;color:#849ca9}
+
+.ss-trustbar b{color:#bdf8e1;font-weight:700}
+.ss-trustbar .ss-live{color:#70f0ce}
+.ss-trustbar .ss-trust-actions{display:flex;gap:5px;margin-left:auto}
+.ss-trustbar button,.ss-trustbar a{appearance:none;border:1px solid rgba(52,211,153,.20);background:rgba(52,211,153,.05);color:#83bda7!important;border-radius:4px;padding:4px 7px;font:inherit;letter-spacing:inherit;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.ss-trustbar button:hover,.ss-trustbar a:hover{color:#effff9!important;border-color:rgba(52,211,153,.55)}
+
+@media(max-width:760px){.ss-trustbar{gap:10px}
+.ss-trustbar .ss-trust-actions{margin-left:0}
+}
+
+
+/* Scientific identity pass: human-readable navigation, technical metadata retained in mono. */
+.ss-ribbon{font:600 12px/1.2 Inter,"Segoe UI",Arial,sans-serif;letter-spacing:.035em;text-transform:none}
+
+.ss-id b{font:700 13px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.15em;text-transform:uppercase}
+.ss-id span{color:#88a8b8;font-size:11px;letter-spacing:.02em}
+
+.ss-pagecode{color:#7895a4;font:600 10px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase}
+
+.ss-trustbar{min-height:36px;font:600 10px/1.2 Inter,"Segoe UI",Arial,sans-serif;letter-spacing:.025em;text-transform:none;color:#849ca9}
+
+.ss-trustbar button,.ss-trustbar a{text-transform:none}
+
+.ss-data-pending{color:#9fb3aa!important;font-style:italic}
+.ss-data-unavailable{color:#e9c46a!important;font-style:normal}

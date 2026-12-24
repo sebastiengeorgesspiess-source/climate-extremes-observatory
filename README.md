@@ -1,5 +1,11 @@
 # Climate Extremes & Earth System Observatory 2.2.0
 
+## Browser interface · 24 December 2026
+
+Explore an annual series, move between years and compare four emissions pathways for a selected country and period.
+
+See the [interface code and integration notes](interface/README.md) or [open the website](https://sebastienspiess.ch/climate/). This source update is separate from the dated research releases below. It does not include a dataset or change the archived methodology.
+
 ## What does zero on the sea-level chart mean?
 
 The parser subtracts the mean of the 1993 samples from each measured value. A value of zero marks that reference level. A missing measurement cannot be interpreted as zero.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 · Browser interface
+
+Explore an annual series, move between years and compare four emissions pathways for a selected country and period. See [the integration notes](interface/README.md) for the required data and a manual check. Earlier release files remain in place.
+
 ## 2.2.0 — 2026-09-11
 
 Corrected country-heat indicator labels, added measured sea level with checksum-checked daily retrieval, and exposed source freshness. See [release notes](RELEASE-20260911.md).

@@ -1,0 +1,98 @@
+:root{
+  --platform-bg:#05070a;
+  --platform-panel:#090d12;
+  --platform-panel-2:#0b1118;
+  --platform-line:#26313d;
+  --platform-text:#eef4f7;
+  --platform-muted:#92a4b1;
+  --platform-accent:#72ddff;
+  --platform-accent-2:#5873ff;
+  --platform-warning:#ffb454;
+  --platform-shadow:0 18px 55px rgba(0,0,0,.28);
+}
+
+body[data-observatory]{
+  background-color:var(--platform-bg)!important;
+  color:var(--platform-text);
+  font-size:15px;
+  line-height:1.5;
+  text-rendering:optimizeLegibility;
+}
+body[data-observatory="futures"],
+body[data-observatory="health"],
+body[data-observatory="climate"]{
+  --platform-accent:#70f0ce;
+  --platform-accent-2:#34d399;
+}
+body[data-observatory="commission"]{
+  --platform-accent:#ffb454;
+  --platform-accent-2:#ff8b36;
+  --platform-line:#4b3420;
+}
+body[data-observatory="region"]{
+  --platform-accent:#8ce5d2;
+  --platform-accent-2:#65b8d4;
+}
+
+body[data-observatory] :is(button,select,input,textarea){font-size:12px;min-height:40px}
+body[data-observatory] :is(button,a,input,select,textarea):focus-visible{
+  outline:2px solid var(--platform-accent)!important;
+  outline-offset:3px;
+}
+body[data-observatory] :is(.panel,.glass-panel,.card,.metric-card,.metric,.kpi,.chartcard,.scope,.stamp,.fact){
+  border-color:var(--platform-line)!important;
+  background-color:var(--platform-panel)!important;
+  box-shadow:var(--platform-shadow);
+}
+body[data-observatory] :is(.panel,.glass-panel,.card,.metric-card,.metric,.kpi,.chartcard){
+  background-image:linear-gradient(145deg,rgba(13,20,29,.96),rgba(6,9,13,.97))!important;
+}
+body[data-observatory] :is(.eyebrow,.ey,.mono,small,.metric-label,.panel-title,.section-title){
+  font-size:max(10px,.72rem)!important;
+  letter-spacing:.11em;
+}
+body[data-observatory] :is(.subtitle,.lead,.lede,.guardrail,.notice,.scope p,.panel p){
+  line-height:1.6;
+}
+body[data-observatory] :is(.btn,.btn-refresh,.actions button,.tabs button,.metricbuttons button){
+  border-color:color-mix(in srgb,var(--platform-accent) 55%,var(--platform-line))!important;
+}
+body[data-observatory] :is(.btn,.btn-refresh,.actions button,.tabs button,.metricbuttons button):hover{
+  border-color:var(--platform-accent)!important;
+  box-shadow:0 0 20px color-mix(in srgb,var(--platform-accent) 18%,transparent);
+}
+
+body[data-observatory="internet"] .top,
+body[data-observatory="commission"] .top,
+body[data-observatory="region"]>header{
+  min-height:60px;
+  background:rgba(5,7,10,.95)!important;
+  border-bottom:1px solid var(--platform-line)!important;
+  backdrop-filter:blur(14px);
+}
+body[data-observatory] :is(.brand,.ss-brand){font-size:13px!important;letter-spacing:.16em}
+body[data-observatory] :is(.nav,header nav) a{font-size:11px!important;letter-spacing:.08em}
+body[data-observatory] :is(.back,.cta){font-size:11px!important;color:var(--platform-accent)!important}
+
+body[data-observatory] .ss-trustbar{
+  scrollbar-width:thin;
+  scrollbar-color:var(--platform-line) var(--platform-bg);
+}
+body[data-observatory] .ss-trustbar::-webkit-scrollbar{height:5px}
+body[data-observatory] .ss-trustbar::-webkit-scrollbar-track{background:var(--platform-bg)}
+body[data-observatory] .ss-trustbar::-webkit-scrollbar-thumb{background:var(--platform-line);border-radius:6px}
+
+@media(max-width:900px){
+  body[data-observatory]{font-size:14px}
+  body[data-observatory] :is(.nav,header nav){gap:10px}
+}
+@media(max-width:720px){
+  body[data-observatory] :is(.nav,header nav){overflow-x:auto;max-width:100%;scrollbar-width:thin}
+}
+@media(prefers-reduced-motion:reduce){
+  body[data-observatory] *,body[data-observatory] *:before,body[data-observatory] *:after{
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    scroll-behavior:auto!important;
+  }
+}

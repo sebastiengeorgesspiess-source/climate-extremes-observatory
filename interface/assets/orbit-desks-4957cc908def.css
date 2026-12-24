@@ -1,0 +1,58 @@
+.od-main{--od-line:#324c61;--od-mint:#98efd8;--od-muted:#bed3e1;--od-sans:system-ui,"Segoe UI",sans-serif}
+.od-main .od-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:16px 0 8px;min-width:0}
+.od-heading>div>span,.od-main .od-about>summary{font:600 12px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.08em;color:var(--od-mint)}
+.od-heading>div>span{display:block;text-transform:uppercase}
+body main.od-main .od-heading h1{font:normal clamp(36px,3.8vw,62px)/1.08 Georgia,serif!important;letter-spacing:-.045em!important;color:#f4f9fc!important;text-transform:none!important;text-shadow:none!important;margin:5px 0 0!important;max-width:none!important}
+.od-main .od-about{padding:0!important;border:0!important;background:transparent!important;margin:0 0 10px!important;min-width:0}
+.od-main .od-about>summary{display:list-item;list-style:disclosure-closed inside;line-height:40px;min-height:40px;letter-spacing:.02em;cursor:pointer;width:max-content;font-size:14px}
+.od-main .od-about[open]>summary{list-style-type:disclosure-open}
+.od-main .od-about .hero{min-height:0!important;padding:14px!important;margin:8px 0!important;background:#0b1f2b!important}
+.od-main .od-about .hero>div:first-child>:is(.eyebrow,.kicker){display:none!important}
+.od-main .od-about .hero p{font:16px/1.52 var(--od-sans)!important;color:var(--od-muted)!important}
+.od-main .od-about .ss-project-story{width:100%!important;margin:12px auto!important;max-width:none!important}
+.od-main .od-about .status,.od-main .od-about .statusline{font-size:14px}
+.od-main .od-topics,.od-main .health-views{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:0 0 12px!important;min-width:0;padding:0;position:static}
+.od-main .od-topics button,.od-main .health-views button{display:flex;justify-content:center;align-items:center;gap:9px;padding:11px 7px!important;background:#0b1b2beb!important;min-height:48px;color:#dbeaf3!important;letter-spacing:0!important;border:1px solid #40596e!important;border-radius:6px!important;font:600 15px/1.3 var(--od-sans)!important;cursor:pointer;text-transform:none!important;min-width:0;overflow-wrap:anywhere;white-space:normal}
+.od-main .od-topics button:is([aria-pressed=true],:hover),.od-main .health-views button:is([aria-pressed=true],:hover){background:linear-gradient(130deg,#12413e,#102535)!important;border-color:#83decd!important;color:#a1f6e0!important}
+.od-main .od-topics svg{height:21px;width:21px;flex:none;stroke:currentColor;stroke-width:1.55;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.od-main :is(.od-topics,.health-views,.od-about) :focus-visible{outline:3px solid #ffdc97!important;outline-offset:2px}
+.od-main [data-od-off]{display:none!important}
+.od-main.od-model .section-nav{display:none!important}
+.od-main.od-model{padding-top:0!important}
+.od-main.od-model #pulse{margin-top:12px}
+.od-main.od-health .health-views{grid-template-columns:1.3fr 1fr 1fr}
+.od-health>.note[role=status]{font:14px/1.45 var(--od-sans);margin:0 0 10px;color:var(--od-muted)}
+.od-health #health-outbreaks>p.note{display:none}
+.od-health #health-outbreaks .panel-head h2{font:500 22px/1.22 Georgia,serif!important;letter-spacing:-.025em!important;text-transform:none!important}
+.od-health #health-outbreaks .panel-head>:not(h2){display:none}
+.od-health #health-outbreaks .panel-head{padding:16px}
+.od-health .notice-group summary{cursor:pointer;min-height:48px}
+.od-health .notice-group summary strong{font:600 16px/1.4 var(--od-sans);color:#edf6fd}
+.od-health .notice-group summary time{color:var(--od-mint)}
+.od-health .notice-group p{font:16px/1.56 var(--od-sans);color:#c5d8e5}
+.od-health .health-selection{margin:8px 0}
+.od-health .health-selection select,.od-health #countryB{font-size:16px;min-height:44px}
+.od-main.od-health,.od-main.od-climate{padding-top:1px!important}
+.od-health #health-outbreaks{background:linear-gradient(140deg,#0f2332,#07121f 50%)!important;border:1px solid var(--od-line);border-radius:10px}
+@media(min-width:850px){.od-main>.od-about:not([open]){display:flex;justify-content:end;margin-top:-54px!important;margin-bottom:14px!important}.od-main>.od-heading{padding-right:190px}.od-main.od-health .health-views{max-width:760px}}
+@media(max-width:1050px){.od-main .od-topics{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:580px){.od-main .od-topics button{flex-direction:column;gap:4px;padding:8px 2px!important;font-size:13px!important}.od-main .health-views button{padding:7px 3px!important;font-size:13px!important}.od-main .health-views{gap:4px}.od-heading>div>span{font-size:11px}.od-main.od-health #health-outbreaks .panel-head{padding:14px 12px}.od-main.od-health #feed{padding:0 12px 12px}.od-main .od-heading{margin-top:12px}}
+@media(max-width:365px){.od-main .health-views{grid-template-columns:1.15fr 1fr 1fr}.od-main .health-views button{font-size:12px!important;hyphens:auto}.od-main .od-topics button{font-size:12px!important}}
+
+.od-health .health-selection :is(label,select){font:500 15px/1.35 system-ui!important}
+.od-health .health-selection select{padding:10px 8px!important;color:#eef7ff!important;background:#0a1b28!important;max-width:100%;border:1px solid #45637b!important;border-radius:6px!important}
+.od-health .health-selection .od-pair{flex:1 1 280px}
+@media(max-width:640px){.od-health .health-selection .od-pair,.od-health .health-selection{flex-direction:column;align-items:stretch!important;gap:6px!important}.od-health .health-selection .od-pair{flex:0 0 auto;width:100%}.od-health .health-selection select{width:100%!important;font-size:16px!important}}
+
+.od-health .workspace .panel-head .metric-select,.od-health .workspace #metricSelect{min-width:0!important;max-width:100%!important;white-space:normal!important;box-sizing:border-box!important}
+@media(max-width:575px){.od-health .workspace .panel-head .metric-select{display:grid!important;grid-template-columns:minmax(0,1fr);gap:5px;width:100%!important}.od-health .workspace #metricSelect{width:100%!important;font-size:16px!important}}
+
+.od-health .health-selection .od-pair{display:flex;align-items:center;flex-wrap:wrap;gap:10px;min-width:0;font:600 15px/1.4 system-ui;color:#9fd6ff}
+.od-health .od-pair[hidden]{display:none!important}
+.od-health .health-selection{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.od-health .health-selection[hidden]{display:none!important}
+.od-health .health-selection .od-pair select{min-width:0;max-width:100%}
+.od-health #feed .notice-group[open] summary{border-left:3px solid #9beedd;background:#102838}
+.od-health #feed .notice-group article{padding-left:12px;padding-right:12px}
+.od-health #feed .notice-group article>a{display:inline-flex;align-items:center;min-height:44px;color:#94ebd6}
+.od-health #feed .notice-group article p:empty{display:none}

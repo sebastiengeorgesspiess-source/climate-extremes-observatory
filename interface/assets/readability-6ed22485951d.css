@@ -1,0 +1,9 @@
+/* Readable labels and untruncated module summaries. */
+body :is(.eyebrow,.kicker,.read,.meta,.section-nav a,.hero-actions button,.controls button,.glossary summary,.ss-global-menu,.btn,.note){font-size:clamp(.8125rem,.78rem + .08vw,.95rem)!important;line-height:1.45;letter-spacing:.045em}
+body .panel.module p{white-space:normal!important;overflow:visible!important;max-height:none!important;display:block!important;line-height:1.45!important}
+body .panel.module{height:auto!important;min-width:0}
+body :is(.module,.reading-callout,.panel,.card) :is(p,h2,h3,summary){overflow-wrap:anywhere}
+body .section-nav{overflow-x:auto}
+body .section-nav a{flex-shrink:0}
+body .ss-project-copy :is(.eyebrow,.kicker){color:#9fefe3}
+@media(max-width:600px){body :is(.module,.panel) p{hyphens:auto}body .panel.module p{font-size:.92rem!important}}
